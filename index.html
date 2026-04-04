@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="reset.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <title>Sign Up form</title>
+</head>
+
+<body>
+    <div class="container">
+        <section class="left">
+            <div class="logo-container">
+                <img class="odin-logo" src="./odin-lined.png" alt="odin logo">
+                <span class="odin-logo-text">ODIN</span>
+            </div>
+        </section>
+
+        <section class="right">
+            <header class="description">
+                <p>This is not a real online service! You know you need something like this in your life to help you
+                    realize
+                    your deepest dreams.</p>
+                <span>Sign up <i>now</i> to get started.</span>
+                <p>You know you want to.</p>
+            </header>
+
+            <main class="form">
+                <form id="form">
+                    <fieldset>
+                        <legend>Let's do this!</legend>
+
+                        <div class="double-wrapper">
+                            <div class="input-wrapper">
+                                <label for="first-name">FIRST NAME</label>
+                                <input id="first-name" type="text" name="first-name" placeholder="eg. Thor" required>
+                            </div>
+
+                            <div class="input-wrapper">
+                                <label for="last-name">LAST NAME</label>
+                                <input id="last-name" type="text" name="last-name" placeholder="eg. Odinson" required>
+                            </div>
+                        </div>
+
+                        <div class="double-wrapper">
+                            <div class="input-wrapper">
+                                <label for="email">EMAIL</label>
+                                <input id="email" type="email" name="email" placeholder="eg. thorodinson@gmail.com" required>
+                            </div>
+    
+                            <div class="input-wrapper">
+                                <label for="phone">PHONE NUMBER</label>
+                                <input id="phone" type="tel" name="phone" placeholder="8252****89" pattern="[0-9]{10}" title="Format: 8252****89" required>
+                            </div>
+                        </div>
+
+
+                        <div class="double-wrapper">
+                            <div class="input-wrapper">
+                                <label for="password">PASSWORD</label>
+                                <input id="password" type="password" name="password" placeholder="********" required>
+                            </div>
+    
+                            <div class="input-wrapper">
+                                <label for="cpassword">CONFIRM PASSWORD</label>
+                                <input id="cpassword" type="password" name="cpassword" placeholder="********" required>
+                            </div>
+                        </div>
+                    </fieldset>
+                </form>
+            </main>
+
+            <footer>
+                <button type="submit" form="form">Create Account</button>
+                <p>Already have an account? <a href="#">Log in</a></p>
+            </footer>
+        </section>
+    </div>
+
+    <script>
+        document.querySelector("form").addEventListener("submit", (e)=>e.preventDefault());
+    </script>
+</body>
+
+</html>
