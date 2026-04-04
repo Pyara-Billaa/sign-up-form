@@ -129,10 +129,10 @@ footer > p > a {
     gap:2rem;
   }
 
-  input:valid{
+  input:user-valid{
     border:1px solid green;
   }
-  input:invalid{
+  input:user-invalid{
     border:1px solid red;
   }
   input:focus{
