@@ -81,6 +81,18 @@ input{
   border-radius: 0.3rem;
 }
 
+  input:user-valid{
+    border:1px solid green;
+  }
+  input:user-invalid{
+    border:1px solid red;
+  }
+  input:focus{
+    outline:none;
+    border:1px solid blue;
+    box-shadow: 2px 2px 3px rgba(112, 128, 144, 0.3);
+  }
+
 label {
   font-size: 0.625rem;
   font-weight: 600;
@@ -127,17 +139,5 @@ footer > p > a {
     display:flex;
     width:25rem;
     gap:2rem;
-  }
-
-  input:user-valid{
-    border:1px solid green;
-  }
-  input:user-invalid{
-    border:1px solid red;
-  }
-  input:focus{
-    outline:none;
-    border:1px solid blue;
-    box-shadow: 2px 2px 3px rgba(112, 128, 144, 0.3);
   }
 }
